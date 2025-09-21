@@ -1,0 +1,33 @@
+<stacks>
+  <content>
+    <heroTitle>Build Your Stack</heroTitle>
+    <heroDescription>Choose from curated stacks by the community or generate your own AI-powered front-end stack.</heroDescription>
+    <heroCtaLabel>Create a Stack</heroCtaLabel>
+    <siteTitle>HttpStack</siteTitle>
+    <siteTagline>Custom Tech, Simplified</siteTagline>
+    <intro>
+      Stacks help you launch projects faster. Use presets designed by other developers or
+      let our AI build a stack tailored for you.
+    </intro>
+  </content>
+  <ctas>
+    <cta>
+      <heading>Generate with AI</heading>
+      <text>Let AI build your front-end stack in seconds.</text>
+      <ctaLabel>Generate Stack</ctaLabel>
+      <ctaUri>/stacks/generate</ctaUri>
+    </cta>
+    <cta>
+      <heading>Community Presets</heading>
+      <text>Browse and use stacks created by other developers.</text>
+      <ctaLabel>View Presets</ctaLabel>
+      <ctaUri>/stacks/presets</ctaUri>
+    </cta>
+    <cta>
+      <heading>Save &amp; Share</heading>
+      <text>Save your stack and share it with the community.</text>
+      <ctaLabel>Save My Stack</ctaLabel>
+      <ctaUri>/stacks/save</ctaUri>
+    </cta>
+  </ctas>
+</stacks>

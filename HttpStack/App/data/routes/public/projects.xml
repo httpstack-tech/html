@@ -1,0 +1,34 @@
+<!-- PROJECTS PAGE -->
+<projects>
+  <content>
+    <heroTitle>Our Projects</heroTitle>
+    <heroDescription>Explore our portfolio of projects and open source contributions.</heroDescription>
+    <heroCtaLabel>View Projects</heroCtaLabel>
+    <siteTitle>HttpStack</siteTitle>
+    <siteTagline>Building the Future</siteTagline>
+    <intro>
+      Discover real-world applications and open-source projects developed
+      by HttpStack. From tools to full applications, see what we’ve built.
+    </intro>
+  </content>
+  <ctas>
+    <cta>
+      <heading>View Portfolio</heading>
+      <text>See completed projects and case studies.</text>
+      <ctaLabel>View Portfolio</ctaLabel>
+      <ctaUri>/projects/portfolio</ctaUri>
+    </cta>
+    <cta>
+      <heading>Explore GitHub</heading>
+      <text>Check out our open-source repositories and contributions.</text>
+      <ctaLabel>Visit GitHub</ctaLabel>
+      <ctaUri>https://github.com/your-github-username</ctaUri>
+    </cta>
+    <cta>
+      <heading>Submit a Project Idea</heading>
+      <text>Have an idea? Share it with us and collaborate.</text>
+      <ctaLabel>Submit Idea</ctaLabel>
+      <ctaUri>/projects/submit</ctaUri>
+    </cta>
+  </ctas>
+</projects>

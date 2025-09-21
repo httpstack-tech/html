@@ -1,0 +1,26 @@
+RewriteEngine On
+
+# Prevent directory listing
+Options -Indexes
+
+# Redirect localhost and localhost/ to localhost/home
+RewriteCond %{HTTP_HOST} ^localhost$ [NC]
+RewriteRule ^(|/)$ /home [R=301,L]
+# Redirect root URL (e.g., http://example.com or http://example.com/) to index.php
+RewriteCond %{REQUEST_URI} ^/$
+RewriteRule ^ public/index.php [L]
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ public/index.php [L]
+    # Redirect localhost root to /home
+    RewriteCond %{HTTP_HOST} ^localhost$ [NC]
+    RewriteRule ^/?$ /home [R=301,L]
+
+    # Route all requests for non-existent files/dirs to the front controller
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule . public/index.php [L]
+</IfModule>

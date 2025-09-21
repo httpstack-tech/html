@@ -1,0 +1,33 @@
+<contact>
+  <content>
+    <heroTitle>Get in Touch</heroTitle>
+    <heroDescription>We’re here to answer your questions, provide quotes, or just chat about your project needs.</heroDescription>
+    <heroCtaLabel>Contact Us</heroCtaLabel>
+    <heroCtaUri>/contact</heroCtaUri>
+    <pageTitle>Contact</pageTitle>
+    <intro>
+      Have a question or want to start a project? Our team is ready to help.
+      Use the options below to reach us directly or request a personalized quote.
+    </intro>
+  </content>
+  <ctas>
+    <cta>
+      <heading>Send a Message</heading>
+      <text>Fill out our simple contact form to send us a message directly.</text>
+      <ctaLabel>Message Us</ctaLabel>
+      <ctaUri>/contact/form</ctaUri>
+    </cta>
+    <cta>
+      <heading>Request a Quote</heading>
+      <text>Tell us about your project and get a customized estimate.</text>
+      <ctaLabel>Get a Quote</ctaLabel>
+      <ctaUri>/contact/quote</ctaUri>
+    </cta>
+    <cta>
+      <heading>Contact Info</heading>
+      <text>Email: chris@httpstack.tech | Phone: (559) 400-5295</text>
+      <ctaLabel>Call or Email</ctaLabel>
+      <ctaUri>mailto:chris@httpstack.tech</ctaUri>
+    </cta>
+  </ctas>
+</contact>

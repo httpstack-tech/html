@@ -1,0 +1,33 @@
+<login>
+  <content>
+    <heroTitle>Welcome Back</heroTitle>
+    <heroDescription>Login to your account to manage your stacks, projects, and services.</heroDescription>
+    <heroCtaLabel>Login</heroCtaLabel>
+    <siteTitle>HttpStack</siteTitle>
+    <siteTagline>Your Digital Workspace</siteTagline>
+    <intro>
+      Securely log in to access your personalized dashboard,
+      saved stacks, and project management tools.
+    </intro>
+  </content>
+  <ctas>
+    <cta>
+      <heading>Login with Email</heading>
+      <text>Use your email and password to log in.</text>
+      <ctaLabel>Login</ctaLabel>
+      <ctaUri>/login/email</ctaUri>
+    </cta>
+    <cta>
+      <heading>Forgot Password</heading>
+      <text>Recover access to your account if you’ve lost your password.</text>
+      <ctaLabel>Reset Password</ctaLabel>
+      <ctaUri>/login/reset</ctaUri>
+    </cta>
+    <cta>
+      <heading>New User?</heading>
+      <text>Don’t have an account? Create one in seconds.</text>
+      <ctaLabel>Sign Up</ctaLabel>
+      <ctaUri>/signup</ctaUri>
+    </cta>
+  </ctas>
+</login>
